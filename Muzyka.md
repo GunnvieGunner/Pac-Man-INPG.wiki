@@ -14,3 +14,6 @@ Krótka forma (ok. 4 takty), w stylu fanfary. Planowany termin ukończenia - 3 s
 
 ## Defeat / You Died
 Krótka forma (jak wyżej), z wyraźną konkluzją. Planowany termin ukończenia - 3 sprint
+
+# Moje narzędzia pracy
+Używam programu MuseScore 3 (download: https://musescore.org/en).
