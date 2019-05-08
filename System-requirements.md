@@ -1,4 +1,4 @@
-Pac-Man run on:
+Pac-Man runs on:
 
 calculator (casio fx350 or higher),
 xbox,
