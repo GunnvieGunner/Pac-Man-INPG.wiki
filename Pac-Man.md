@@ -1,5 +1,5 @@
 Pac-Man
 
-Pac-Man[a] (stylized in all caps) is an arcade game designed by Toru Iwatani and published by Namco and Midway Games. It was initally released in Japan as PUCKMAN in May 1980, followed by the United States in October of the same year.
+Pac-Man is an arcade game designed by Toru Iwatani and published by Namco and Midway Games. It was initally released in Japan as PUCKMAN in May 1980, followed by the United States in October of the same year.
 
 The gameplay involves the titular character in an enclosed maze filled with individual dots, or pellets. The goal is to consume all of the pellets while avoiding four multi-colored "ghosts" that wander around the maze. As the levels progress, the ghosts progressively become more aggressive, changing their behavior and patterns. If a ghost touches Pac-Man, he loses a life, which can be regained at certain point values. The maze also contains four large "power pellets", which gives the player temporary invulnerability, allowing them to consume the ghosts to earn more points. Throughout the game, fruits also appear in the center of the maze, which can be consumed to earn more points. 
