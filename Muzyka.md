@@ -9,7 +9,7 @@ Forma dwuczęściowa złożona. Do końca 1 sprintu zrobię część A i zacznę
 ## Main Theme
 Forma - TBA. Planowany termin - 2 sprint
 
-## Boost Mode
+## Power Up
 Inspiracja Starman Theme z Super Mario Bros 1. Planowany termin - 2/3 sprint
 
 ## Victory
