@@ -7,7 +7,10 @@ Wszystkie w tempie q=120-150 i tej samej tonacji.
 Forma dwuczęściowa złożona. Do końca 1 sprintu zrobię część A i zacznę cz. B.
 
 ## Main Theme
-Forma - TBA. Planowany termin - 2 sprint.
+Forma - TBA. Planowany termin - 2 sprint
+
+## Boost Mode
+Inspiracja Starman Theme z Super Mario Bros 1. Planowany termin - 2/3 sprint
 
 ## Victory
 Krótka forma (ok. 4 takty), w stylu fanfary. Planowany termin ukończenia - 3 sprint.
